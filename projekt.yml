@@ -1,0 +1,16 @@
+name: NotesApp
+options:
+  bundleIdPrefix: de.Johann
+targets:
+  NotesApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [NotesApp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.deinname.notizen
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Notizen
+        CODE_SIGNING_ALLOWED: NO
